@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QRCode Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="box">
+    <h1 align="center" id="bg">QR Code Generator</h1>
+    <input type="url" id="typ" required >
+        <div id="qrcode">
+            <img src="https://barcode.orcascan.com?type=azteccode&data= enter your data" alt="">
+        </div>
+    <button id="btn">Generate QRCode</button>  
+    </div>
+    <script src="QR.js"></script>
+</body>
+</html>
